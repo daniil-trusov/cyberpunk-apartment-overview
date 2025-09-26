@@ -1,0 +1,5 @@
+export const PARALLAX_INITIAL_STATE = { x: 0, y: 0, rotX: 0, rotY: 0 };
+export const PARALLAX_MAX_OFFSET = -75;
+export const PARALLAX_MAX_ROTATION = 7;
+export const PARALLAX_BACKGROUND_SCALE = 110;
+export const PARALLAX_BACKGROUND_OFFSET = (PARALLAX_BACKGROUND_SCALE - 100) / 2;
